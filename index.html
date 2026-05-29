@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Relatorio SEO - controltech.ind.br</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',system-ui,sans-serif;background:#f8fafc;color:#1e293b;line-height:1.55}
+.wrap{max-width:1100px;margin:0 auto;padding:40px 24px}
+.brand-bar{height:5px;background:linear-gradient(90deg,#0f766e,#2563eb,#7c3aed);border-radius:4px;margin-bottom:32px}
+header{margin-bottom:28px}
+header h1{font-size:28px;font-weight:800;color:#0f172a;margin-bottom:6px}
+header .sub{font-size:14px;color:#64748b;margin-bottom:14px}
+.info-row{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:13px;color:#475569}
+.info-row b{color:#0f172a}
+.info-row a{color:#2563eb;text-decoration:none}
+.niche-banner{background:linear-gradient(135deg,#7c3aed,#2563eb);color:#fff;border-radius:12px;padding:24px 28px;margin-bottom:28px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;box-shadow:0 4px 12px rgba(124,58,237,.18)}
+.niche-banner .niche-label{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:1px;opacity:.85;margin-bottom:6px}
+.niche-banner .niche-val{font-size:38px;font-weight:800;line-height:1}
+.niche-banner .niche-sub{font-size:13px;opacity:.9;margin-top:4px}
+.niche-banner .niche-icon{font-size:48px;opacity:.4;font-weight:800}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:28px}
+.card{background:#fff;border-radius:12px;padding:20px;box-shadow:0 1px 3px rgba(0,0,0,.06);border-left:4px solid transparent}
+.card.c1{border-left-color:#2563eb}.card.c2{border-left-color:#0f766e}
+.card.c3{border-left-color:#f97316}.card.c4{border-left-color:#7c3aed}
+.card .label{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.6px;color:#64748b;margin-bottom:4px}
+.card .val{font-size:28px;font-weight:800;color:#0f172a}
+.card .val.teal{color:#0f766e}.card .val.orange{color:#f97316}.card .val.purple{color:#7c3aed}
+section{margin-bottom:28px}
+section h2{font-size:17px;font-weight:700;color:#0f172a;margin-bottom:12px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+.brief-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 24px;background:#fff;border-radius:10px;padding:18px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.brief-grid .lab{font-size:11px;text-transform:uppercase;letter-spacing:.5px;color:#64748b;font-weight:600;padding-top:8px}
+.brief-grid .val{font-size:14px;color:#1e293b;padding-bottom:8px;border-bottom:1px solid #f1f5f9}
+.brief-grid .lab:last-of-type,.brief-grid .val:last-of-type{border:none}
+table{width:100%;border-collapse:collapse;font-size:13px;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+thead th{background:#f1f5f9;color:#475569;font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.5px;padding:12px 14px;text-align:left}
+thead th.r{text-align:right}thead th.c{text-align:center}
+tbody td{padding:10px 14px;border-top:1px solid #f1f5f9;color:#334155}
+tbody td.r{text-align:right;font-variant-numeric:tabular-nums}tbody td.c{text-align:center}
+tbody tr:hover{background:#f8fafc}
+.vol-high{color:#0f766e;font-weight:700}
+.tag{display:inline-block;padding:3px 10px;border-radius:999px;font-size:11px;font-weight:600;letter-spacing:.3px;text-transform:uppercase}
+.tag.topo{background:rgba(2,132,199,.12);color:#0369a1}
+.tag.fundo{background:rgba(220,38,38,.10);color:#b91c1c}
+.tag.local{background:rgba(15,118,110,.12);color:#0f766e}
+.pos-top{color:#0f766e;font-weight:700}
+.pos-mid{color:#f97316;font-weight:700}
+.pos-low{color:#dc2626;font-weight:700}
+.pos-na{color:#94a3b8}
+.comp-section{display:grid;grid-template-columns:1fr;gap:16px;margin-top:8px}
+.comp-card{background:#fff;border-radius:10px;padding:18px;box-shadow:0 1px 3px rgba(0,0,0,.04);border-left:4px solid #7c3aed}
+.comp-card .ck{font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:#7c3aed;font-weight:700;margin-bottom:2px}
+.comp-card .kw{font-size:18px;font-weight:800;color:#0f172a;margin-bottom:2px}
+.comp-card .vol{font-size:12px;color:#64748b;margin-bottom:12px}
+.comp-card ol{padding-left:18px;margin:0}
+.comp-card li{padding:8px 0;border-bottom:1px solid #f1f5f9}
+.comp-card li:last-child{border-bottom:none}
+.comp-card li b{color:#0f172a;font-size:14px}
+.comp-card li a{color:#2563eb;text-decoration:none;font-size:12px;display:block;margin-top:2px;word-break:break-all}
+.comp-card li .title{color:#475569;font-size:12px;margin-top:4px;line-height:1.4}
+.meta-tag{display:inline-block;padding:3px 10px;background:#eef2ff;color:#3730a3;font-size:11px;font-weight:600;border-radius:6px;margin-left:8px}
+.tr-table{margin-top:6px}
+.tr-table .role-cli{background:#eff6ff;font-weight:700;color:#0f172a}
+.tr-table .num{font-variant-numeric:tabular-nums;text-align:right}
+.tr-table .grow-up{color:#16a34a;font-weight:700}
+.tr-table .grow-down{color:#dc2626;font-weight:700}
+.tr-table .grow-na{color:#94a3b8}
+.tr-table th.sub{background:#e2e8f0;color:#334155;font-size:10px}
+.tr-legend{font-size:12px;color:#64748b;margin-top:6px;margin-bottom:6px}
+.tr-legend b{color:#0f172a}
+.perfil-tag{display:inline-block;padding:3px 10px;border-radius:999px;font-size:11px;font-weight:600;letter-spacing:.3px}
+.perfil-tag.perf-esp{background:rgba(34,197,94,.14);color:#15803d}
+.perfil-tag.perf-gen{background:rgba(245,158,11,.14);color:#a16207}
+footer{text-align:center;margin-top:32px;padding-top:20px;border-top:1px solid #e2e8f0;font-size:12px;color:#94a3b8}
+@media(max-width:760px){.cards{grid-template-columns:1fr 1fr}.brief-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand-bar"></div>
+  <header>
+    <h1>Relatorio de Potencial SEO</h1>
+    <div class="sub">Automação Industrial &middot; Escopo Nacional</div>
+    <div class="info-row">
+      <span>Cliente: <b><a href="https://controltech.ind.br/" target="_blank" rel="noopener">controltech.ind.br</a></b></span>
+      <span>Base: <b>Brasil (br)</b></span>
+      <span>Termos: <b>50</b></span>
+      <span>Volume total: <b>13.790</b> /mes</span>
+      <span>Data: <b>29/05/2026</b></span>
+    </div>
+  </header>
+
+  <div class="niche-banner">
+    <div>
+      <div class="niche-label">Volume Mensal Total do Nicho</div>
+      <div class="niche-val">13.790</div>
+      <div class="niche-sub">somando todas as 50 palavras analisadas</div>
+    </div>
+    <div class="niche-icon">50</div>
+  </div>
+
+  <div class="cards">
+    <div class="card c1"><div class="label">Palavras analisadas</div><div class="val">50</div></div>
+    <div class="card c2"><div class="label">Top 3 keywords</div><div class="val teal">5.300</div></div>
+    <div class="card c3"><div class="label">Maior volume</div><div class="val orange">2.400</div></div>
+    <div class="card c4"><div class="label">Topo / Fundo</div><div class="val purple">1/49</div></div>
+  </div>
+
+  <section>
+    <h2>Palavras-Chave &mdash; 50 termos (ordenado por volume) <span class="meta-tag">DataForSEO &middot; Google Ads</span></h2>
+    <table>
+      <thead>
+        <tr>
+          <th>#</th><th>Palavra-chave</th><th class="c">Funil</th>
+          <th class="r">Volume Medio /mes</th><th class="c">Posicao Google</th>
+        </tr>
+      </thead>
+      <tbody>
+<tr><td>1</td><td>o que e automacao industrial</td><td class="c"><span class="tag topo">topo</span></td><td class="r vol-high">2.400</td><td class="c"><span class="pos-low">N/R</span></td></tr>
+<tr><td>2</td><td>automacao industrial</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">1.600</td><td class="c"><span class="pos-low">N/R</span></td></tr>
+<tr><td>3</td><td>filtros hidraulicos</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">1.300</td><td class="c"><span class="pos-low">N/R</span></td></tr>
+<tr><td>4</td><td>bombas hidraulicas</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">1.300</td><td class="c"><span class="pos-low">N/R</span></td></tr>
+<tr><td>5</td><td>empresas de automacao industrial</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">1.000</td><td class="c"><span class="pos-low">N/R</span></td></tr>
+<tr><td>6</td><td>sistema de automacao</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">1.000</td><td class="c"><span class="pos-low">N/R</span></td></tr>
+<tr><td>7</td><td>sistema de controle</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">880</td><td class="c"><span class="pos-low">N/R</span></td></tr>
+<tr><td>8</td><td>cilindros hidraulicos</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">720</td><td class="c"><span class="pos-low">N/R</span></td></tr>
+<tr><td>9</td><td>hidraulica industrial</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">480</td><td class="c"><span class="pos-low">N/R</span></td></tr>
+<tr><td>10</td><td>filtros industriais</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">480</td><td class="c"><span class="pos-low">N/R</span></td></tr>
+<tr><td>11</td><td>valvulas hidraulicas</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">480</td><td class="c"><span class="pos-low">N/R</span></td></tr>
+<tr><td>12</td><td>sensores industriais</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">390</td><td class="c"><span class="pos-low">N/R</span></td></tr>
+<tr><td>13</td><td>equipamentos pneumaticos</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">320</td><td class="c"><span class="pos-low">N/R</span></td></tr>
+<tr><td>14</td><td>motores hidraulicos</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">320</td><td class="c"><span class="pos-mid">#9</span></td></tr>
+<tr><td>15</td><td>componentes hidraulicos</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">260</td><td class="c"><span class="pos-low">N/R</span></td></tr>
+<tr><td>16</td><td>robotica industrial</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">210</td><td class="c"><span class="pos-low">N/R</span></td></tr>
+<tr><td>17</td><td>seguranca industrial</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">210</td><td class="c"><span class="pos-low">N/R</span></td></tr>
+<tr><td>18</td><td>instrumentacao industrial</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">140</td><td class="c"><span class="pos-low">N/R</span></td></tr>
+<tr><td>19</td><td>controle industrial</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">90</td><td class="c"><span class="pos-low">N/R</span></td></tr>
+<tr><td>20</td><td>automacao e controle</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">70</td><td class="c"><span class="pos-low">N/R</span></td></tr>
+<tr><td>21</td><td>sistemas de controle industrial</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">40</td><td class="c"><span class="pos-low">N/R</span></td></tr>
+<tr><td>22</td><td>pneumatica industrial</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">40</td><td class="c"><span class="pos-low">N/R</span></td></tr>
+<tr><td>23</td><td>acumuladores hidraulicos</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">30</td><td class="c"><span class="pos-low">#14</span></td></tr>
+<tr><td>24</td><td>motores pneumaticos</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">30</td><td class="c"><span class="pos-low">#16</span></td></tr>
+<tr><td>25</td><td>solucoes de automacao industrial</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">—</td><td class="c"><span class="pos-na">—</span></td></tr>
+<tr><td>26</td><td>filtracao industrial</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">—</td><td class="c"><span class="pos-na">—</span></td></tr>
+<tr><td>27</td><td>comprar automacao industrial</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">—</td><td class="c"><span class="pos-na">—</span></td></tr>
+<tr><td>28</td><td>preco automacao industrial</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">—</td><td class="c"><span class="pos-na">—</span></td></tr>
+<tr><td>29</td><td>melhor automacao industrial</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">—</td><td class="c"><span class="pos-na">—</span></td></tr>
+<tr><td>30</td><td>contratar automacao industrial</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">—</td><td class="c"><span class="pos-na">—</span></td></tr>
+<tr><td>31</td><td>cotacao automacao industrial</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">—</td><td class="c"><span class="pos-na">—</span></td></tr>
+<tr><td>32</td><td>automacao industrial perto de mim</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">—</td><td class="c"><span class="pos-na">—</span></td></tr>
+<tr><td>33</td><td>comprar controle industrial</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">—</td><td class="c"><span class="pos-na">—</span></td></tr>
+<tr><td>34</td><td>preco controle industrial</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">—</td><td class="c"><span class="pos-na">—</span></td></tr>
+<tr><td>35</td><td>melhor controle industrial</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">—</td><td class="c"><span class="pos-na">—</span></td></tr>
+<tr><td>36</td><td>comprar hidraulica industrial</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">—</td><td class="c"><span class="pos-na">—</span></td></tr>
+<tr><td>37</td><td>preco hidraulica industrial</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">—</td><td class="c"><span class="pos-na">—</span></td></tr>
+<tr><td>38</td><td>comprar pneumatica industrial</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">—</td><td class="c"><span class="pos-na">—</span></td></tr>
+<tr><td>39</td><td>preco pneumatica industrial</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">—</td><td class="c"><span class="pos-na">—</span></td></tr>
+<tr><td>40</td><td>comprar filtracao industrial</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">—</td><td class="c"><span class="pos-na">—</span></td></tr>
+<tr><td>41</td><td>preco filtracao industrial</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">—</td><td class="c"><span class="pos-na">—</span></td></tr>
+<tr><td>42</td><td>comprar instrumentacao industrial</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">—</td><td class="c"><span class="pos-na">—</span></td></tr>
+<tr><td>43</td><td>preco instrumentacao industrial</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">—</td><td class="c"><span class="pos-na">—</span></td></tr>
+<tr><td>44</td><td>filtros de ar e gases</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">—</td><td class="c"><span class="pos-na">—</span></td></tr>
+<tr><td>45</td><td>servicos de automacao industrial</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">—</td><td class="c"><span class="pos-na">—</span></td></tr>
+<tr><td>46</td><td>solucoes de aperto industrial</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">—</td><td class="c"><span class="pos-na">—</span></td></tr>
+<tr><td>47</td><td>solucoes de aplicacao de adesivos</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">—</td><td class="c"><span class="pos-na">—</span></td></tr>
+<tr><td>48</td><td>torquimetros industriais</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">—</td><td class="c"><span class="pos-na">—</span></td></tr>
+<tr><td>49</td><td>ferramentas de alto torque</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">—</td><td class="c"><span class="pos-na">—</span></td></tr>
+<tr><td>50</td><td>ferramentas para remocao industrial</td><td class="c"><span class="tag fundo">fundo</span></td><td class="r vol-high">—</td><td class="c"><span class="pos-na">—</span></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Empresas no Top 3 &mdash; Top 2 Palavras de Maior Volume <span class="meta-tag">SERP DataForSEO</span></h2>
+    <div class="comp-section">
+<div class="comp-card"><div class="ck">Palavra-chave</div><div class="kw">o que e automacao industrial</div><div class="vol">2.400 pesquisas/mes</div><ol><li><b>#2 &middot; siembra.com.br</b><a href="https://www.siembra.com.br/noticias/o-que-e-automacao-industrial/" target="_blank" rel="noopener">https://www.siembra.com.br/noticias/o-que-e-automacao-industrial/</a><div class="title">O que é Automação Industrial?</div></li><li><b>#4 &middot; fia.com.br</b><a href="https://fia.com.br/blog/automacao-industrial/" target="_blank" rel="noopener">https://fia.com.br/blog/automacao-industrial/</a><div class="title">O que é automação industrial, objetivos e impactos nas ...</div></li><li><b>#5 &middot; universal-robots.com</b><a href="https://www.universal-robots.com/br/blog/o-que-e-automacao-industrial/" target="_blank" rel="noopener">https://www.universal-robots.com/br/blog/o-que-e-automacao-industrial/</a><div class="title">O que é automação industrial? Entenda seu funcionamento</div></li></ol></div>
+<div class="comp-card"><div class="ck">Palavra-chave</div><div class="kw">automacao industrial</div><div class="vol">1.600 pesquisas/mes</div><ol><li><b>#2 &middot; sp.senai.br</b><a href="https://www.sp.senai.br/curso/superior-de-tecnologia-em-automacao-industrial/109419" target="_blank" rel="noopener">https://www.sp.senai.br/curso/superior-de-tecnologia-em-automacao-industrial/109419</a><div class="title">Superior de Tecnologia em Automação Industrial</div></li><li><b>#4 &middot; uninter.com</b><a href="https://www.uninter.com/graduacao/semipresencial/tecnologia-em-automacao-industrial/" target="_blank" rel="noopener">https://www.uninter.com/graduacao/semipresencial/tecnologia-em-automacao-industrial/</a><div class="title">Tecnologia em Automação Industrial</div></li><li><b>#5 &middot; estacio.br</b><a href="https://estacio.br/cursos/graduacao/automacao-industrial?srsltid=AfmBOorS5qcrqTfLDEcA6XvRewPEUPbgOTKLtKsfIkMhXNo1VQtacAb7" target="_blank" rel="noopener">https://estacio.br/cursos/graduacao/automacao-industrial?srsltid=AfmBOorS5qcrqTfLDEcA6XvRewPEUPbgOTKLtKsfIkMhXNo1VQtacAb7</a><div class="title">Curso de Automação Industrial Tecnólogo - Graduação</div></li></ol></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Cliente vs Concorrentes &mdash; Trafego SEO <span class="meta-tag">Semrush Organic Overview</span></h2>
+    <div class="tr-legend"><b>SEO</b> = trafego de termos genericos (non-branded, o que importa para crescer). <b>Marca</b> = pesquisas pelo nome da empresa (branded). <b>Perfil</b>: Especialista (foco unico no nicho do cliente) ou Generalista (varios produtos). Comparativo 2026 vs 2025.</div>
+    <table class="tr-table">
+      <thead>
+        <tr>
+          <th>Tipo</th>
+          <th>Dominio</th>
+          <th class="c">Perfil</th>
+          <th class="c">SEO 2026</th>
+          <th class="c">SEO 2025</th>
+          <th class="c">Marca 2026</th>
+          <th class="c">Marca 2025</th>
+          <th class="c">Cresc. SEO</th>
+        </tr>
+      </thead>
+      <tbody>
+<tr class="role-cli"><td>Cliente</td><td><b>controltech.ind.br</b></td><td class="c"><span class="perfil-tag perf-esp">Especialista</span></td><td class="num"><b>208</b></td><td class="num" style="color:#64748b">386</td><td class="num">520</td><td class="num" style="color:#64748b">472</td><td class="num grow-down">-46.1%</td></tr><tr class=""><td>Concorrente</td><td><b>siembra.com.br</b></td><td class="c"><span class="perfil-tag perf-esp">Especialista</span></td><td class="num"><b>1.307</b></td><td class="num" style="color:#64748b">1.766</td><td class="num">0</td><td class="num" style="color:#64748b">0</td><td class="num grow-down">-26.0%</td></tr><tr class=""><td>Concorrente</td><td><b>universal-robots.com</b></td><td class="c"><span class="perfil-tag perf-esp">Especialista</span></td><td class="num"><b>12.001</b></td><td class="num" style="color:#64748b">7.966</td><td class="num">650</td><td class="num" style="color:#64748b">932</td><td class="num grow-up">+50.7%</td></tr><tr class=""><td>Concorrente</td><td><b>kalatec.com.br</b></td><td class="c"><span class="perfil-tag perf-esp">Especialista</span></td><td class="num"><b>25.934</b></td><td class="num" style="color:#64748b">18.214</td><td class="num">1.016</td><td class="num" style="color:#64748b">4.861</td><td class="num grow-up">+42.4%</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <footer>Gerado automaticamente &middot; 29/05/2026 &middot; controltech.ind.br</footer>
+</div>
+</body>
+</html>
